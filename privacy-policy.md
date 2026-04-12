@@ -18,6 +18,8 @@ By using the Game you agree to this policy. If you do not agree, please uninstal
 
 ### 1.1 Information you provide
 - **Account information** — If you sign in (e.g. Sign in with Apple, Google Sign-In), we receive your display name and a platform-specific user identifier. We do not receive or store your password.
+- **Display name** — If you set a display name for leaderboards or social features, it is stored with your account and visible to other players.
+- **Friends and social connections** — If you add friends (via invite link, Game Center, or Google Play Games), we store your friends list to enable social features such as sending and receiving lives, viewing friends' progress, and friend leaderboards.
 - **Support requests** — If you contact us, we retain the correspondence to resolve your issue.
 
 ### 1.2 Information collected automatically
@@ -26,6 +28,7 @@ By using the Game you agree to this policy. If you do not agree, please uninstal
 - **Crash and performance data** — If the Game encounters an error, we may collect a crash report containing the error message, stack trace, device model, OS version, and Game version. No personal data is included.
 - **Device information** — Device type, operating system version, screen resolution, and preferred language. We use this for compatibility and localization.
 - **Purchase receipts** — When you make an in-app purchase, the platform (Apple App Store or Google Play) processes payment. We receive a transaction receipt for verification but never see your payment card details.
+- **Leaderboard and ranking data** — Scores, star counts, and level progress used to rank you on global and friend leaderboards. This data is associated with your display name and is visible to other players.
 
 ### 1.3 Information we do NOT collect
 - We do not collect your precise location, contacts, photos, microphone, or camera data.
@@ -40,10 +43,11 @@ We use collected information to:
 
 - Save and restore your game progress
 - Process and verify in-app purchases
+- Provide social features including leaderboards, friend lists, and life-gifting
 - Diagnose crashes and improve Game stability
 - Analyze aggregated gameplay data to balance difficulty, pricing, and content
 - Respond to support requests
-- Send push notifications you have opted into (e.g. daily rewards, lives refilled)
+- Send push notifications you have opted into (e.g. daily rewards, lives refilled, friend activity)
 
 We do **not** sell your personal information.
 
@@ -59,8 +63,9 @@ We share information only with the following categories of service providers, an
 | Crash reporting (e.g. Sentry) | Diagnose errors | Crash reports, device info |
 | Payment platforms (Apple, Google, Stripe) | Process purchases | Transaction receipts |
 | Push notification service | Deliver opted-in notifications | Device push token |
+| Apple Game Center / Google Play Games | Leaderboards, achievements, friend discovery | Player ID, display name, scores |
 
-We do not share data with data brokers, social networks, or advertising platforms.
+We do not share data with data brokers or advertising platforms.
 
 We may disclose information if required by law, subpoena, or court order.
 
@@ -68,7 +73,8 @@ We may disclose information if required by law, subpoena, or court order.
 
 ## 4. Data Retention
 
-- **Game progress** is retained as long as your account exists or the Game is installed.
+- **Game progress and social data** is retained as long as your account exists or the Game is installed. If you remove a friend, the connection is deleted from both sides.
+- **Leaderboard entries** are retained for the duration of the leaderboard period (weekly, all-time, etc.) and may persist in aggregated form after your account is deleted.
 - **Analytics and crash data** is retained for up to 12 months, then deleted or aggregated.
 - **Purchase records** are retained as required by tax and financial regulations.
 - If you delete your account or request erasure, we will delete your personal data within 30 days, except where retention is legally required.
