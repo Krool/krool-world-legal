@@ -7,6 +7,11 @@ title: Krool World — Legal
 
 Legal documents for Krool World games.
 
+## Dive Dude 2
+
+- [Privacy Policy](divedude2-privacy)
+- [Terms of Service](divedude2-terms)
+
 ## Combo Ace
 
 - [Privacy Policy](privacy-policy)
