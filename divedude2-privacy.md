@@ -6,7 +6,7 @@ title: Privacy Policy — Dive Dude 2
 # Privacy Policy
 
 **Krool World**
-*Last updated: June 17, 2026*
+*Last updated: November 10, 2026*
 
 This privacy policy describes how Krool World ("we", "us", "our") collects, uses, and shares information when you use our game **Dive Dude 2** (the "Game") on iOS or the web.
 
@@ -39,7 +39,7 @@ The Game has **no login or account system**. You do not create an account, and w
 ### 2.4 Information we do NOT collect
 - We do not collect your precise location, contacts, photos, microphone, or camera data.
 - We do not use advertising SDKs or serve ads. No advertising identifiers (IDFA/GAID) are collected.
-- We do not use third-party analytics or tracking SDKs.
+- The iOS app does not run analytics or tracking SDKs. On the web, and only if you choose *Allow* on the consent banner, the Game uses Google Analytics to collect anonymous usage data (gameplay events, device and browser type, and an approximate location derived from your IP address). Its advertising features are disabled, and you can change your choice at any time in Settings.
 - The Game has **no in-app purchases and no real-money transactions**. In-game coins are earned by playing and have no monetary value.
 - The Game is not directed at children under 13, and we do not knowingly collect personal information from children.
 
@@ -61,13 +61,14 @@ We do **not** sell your personal information, and we do not use it for advertisi
 
 ## 4. How We Share Information
 
-We share information only with the following service provider, and only as necessary to operate the Game:
+We share information only with the following service providers, and only as necessary to operate the Game:
 
 | Service | Purpose | Data shared |
 |---------|---------|-------------|
 | Cloudflare (Workers, D1, Durable Objects) | Host the leaderboard, name registry, bottle-message pool, and multiplayer lobbies | Display name, scores and run stats, bottle messages, transient match data, connection data |
+| Google Analytics (web only, with your consent) | Usage measurement | Anonymous gameplay events and standard session data |
 
-Your display name, scores, and any bottle message you send are, by design, visible to other players. We do not share data with data brokers, advertising platforms, or analytics vendors. We may disclose information if required by law, subpoena, or court order. Cloudflare's privacy policy applies to their processing: <https://www.cloudflare.com/privacypolicy/>.
+Your display name, scores, and any bottle message you send are, by design, visible to other players. We do not share data with data brokers or advertising platforms. We may disclose information if required by law, subpoena, or court order. Cloudflare's privacy policy applies to their processing: <https://www.cloudflare.com/privacypolicy/>.
 
 ---
 
@@ -116,4 +117,4 @@ Email: [kroolworld@proton.me](mailto:kroolworld@proton.me)
 
 ---
 
-[Terms of Service](divedude2-terms) | [Home](/)
+[Terms of Service](divedude2-terms) | [Home](./)

@@ -102,4 +102,4 @@ Email: [kroolworld@proton.me](mailto:kroolworld@proton.me)
 
 ---
 
-[Privacy Policy](divedude2-privacy) | [Home](/)
+[Privacy Policy](divedude2-privacy) | [Home](./)

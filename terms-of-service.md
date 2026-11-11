@@ -122,4 +122,4 @@ Email: [kroolworld@proton.me](mailto:kroolworld@proton.me)
 
 ---
 
-[Privacy Policy](privacy-policy) | [Home](/)
+[Privacy Policy](privacy-policy) | [Home](./)

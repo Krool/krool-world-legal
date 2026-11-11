@@ -127,4 +127,4 @@ Email: [kroolworld@proton.me](mailto:kroolworld@proton.me)
 
 ---
 
-[Terms of Service](terms-of-service) | [Home](/)
+[Terms of Service](terms-of-service) | [Home](./)
