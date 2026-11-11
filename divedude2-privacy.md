@@ -23,18 +23,18 @@ The Game has **no login or account system**. You do not create an account, and w
 ## 2. Information We Collect
 
 ### 2.1 Information you provide
-- **Display name** — You may choose a name for your diver. Your chosen name is stored on your device and registered with our online name service so it can appear on leaderboards and in multiplayer. Names are screened by an automatic profanity filter. Auto-generated names are not registered.
-- **Bottle messages** — The Game includes an optional "message in a bottle" feature. If you choose to write and send a short message, it is stored in a shared global pool and may be shown at random to other players. Do not include personal information in a bottle message; treat anything you submit as public.
+- **Display name** — You may choose a name for your diver. Your chosen name is stored on your device and registered with our online name service so it can appear on leaderboards and in multiplayer. Our server runs an automatic profanity filter on names: a filtered name is refused by the name registry and the leaderboards and replaced with a placeholder in multiplayer lobbies. A custom name you type is reserved for your install (see Install ID below) until you reserve a different one or ask us to remove it. Auto-generated names are not registered.
+- **Bottle messages** — The Game includes an optional "message in a bottle" feature. If you choose to write and send a short message, it is stored in a shared global pool and may be shown at random to other players. It is signed with your display name, avatar, and level as they were when you sent it. A message the profanity filter flags is discarded. The pool keeps the newest 2,000 messages, and a player who draws a message can discard it for everyone. Do not include personal information in a bottle message; treat anything you submit as public.
 
 ### 2.2 Information collected automatically
-- **Scores and run statistics** — When you post a score, your run result and associated statistics are sent to our leaderboard service and stored with your display name. This includes Daily Dive results, which are ranked on a shared daily board. To deter cheating, our server records when a run starts and validates the elapsed time when you submit; no other personal data is used for this.
+- **Scores and run statistics** — When you post a score, your run result and associated statistics are sent to our leaderboard service and stored with your display name, selected diver, avatar, run duration, and cause of death. This includes Daily Dive results, which are ranked on a shared daily board. To deter cheating, our server records when a run starts and validates the elapsed time when you submit; no other personal data is used for this.
 - **Multiplayer session data** — If you create or join a multiplayer lobby, our server temporarily stores match data for the duration of the session: an opaque, server-generated, per-room player identifier (a new one each time you join a room, so it cannot be used to track you across rooms), your selected diver, avatar, and reaction emojis, your jump inputs, and your score. This data is transient and tied to the match.
-- **Technical connection data** — When your device contacts our servers, standard connection information such as your IP address is processed to route requests and apply rate limits. We do not use it to build a profile of you.
+- **IP address.** When your device contacts our servers, your IP address is processed to route requests and apply rate limits. Our server does not store the address itself. It stores a salted SHA-256 hash of it, which we cannot turn back into the address, to rate-limit score submissions, run starts, and lobby creation: in a rate-limit log, with each run-start token, with each Daily Dive entry, and with each all-time leaderboard entry (retention for each is in section 5). Name checks, bottle messages, and lobby joins are rate-limited with the address held in server memory for about a minute and not written to storage. We do not use any of this to build a profile of you.
+- **Install ID.** The first time the Game checks or reserves a custom name, or sends or draws a bottle message, it creates a random ID and saves it on your device. It is not derived from your device or identity. Our server stores it next to a custom name you reserve, so only you can keep that name, and next to bottle messages you send, so you are not handed your own message.
 
 ### 2.3 Information stored only on your device
 - **Game progress and settings** — Your progress, coin balance, unlocked divers and cosmetics, achievements, equipped items, multiple local profiles, and preferences are saved locally on your device using local storage. This data does not leave your device unless you post a score or use an online feature described above.
 - **Haptics** — On supported devices the Game triggers vibration feedback. This involves no data collection.
-- **Local notifications** — If you opt in, the Game schedules daily-reminder notifications locally on your device. These are generated on-device; no notification data is sent to us or any third party.
 
 ### 2.4 Information we do NOT collect
 - We do not collect your precise location, contacts, photos, microphone, or camera data.
@@ -65,7 +65,7 @@ We share information only with the following service providers, and only as nece
 
 | Service | Purpose | Data shared |
 |---------|---------|-------------|
-| Cloudflare (Workers, D1, Durable Objects) | Host the leaderboard, name registry, bottle-message pool, and multiplayer lobbies | Display name, scores and run stats, bottle messages, transient match data, connection data |
+| Cloudflare (Workers, D1, Durable Objects) | Host the leaderboard, name registry, bottle-message pool, and multiplayer lobbies | Display name, scores and run stats, bottle messages, install ID, salted IP hash, transient match data, connection data |
 | Google Analytics (web only, with your consent) | Usage measurement | Anonymous gameplay events and standard session data |
 
 Your display name, scores, and any bottle message you send are, by design, visible to other players. We do not share data with data brokers or advertising platforms. We may disclose information if required by law, subpoena, or court order. Cloudflare's privacy policy applies to their processing: <https://www.cloudflare.com/privacypolicy/>.
@@ -75,9 +75,12 @@ Your display name, scores, and any bottle message you send are, by design, visib
 ## 5. Data Retention
 
 - **Local game data** is retained on your device until you clear local storage or uninstall the Game.
-- **Display names** are retained in the name registry to keep names consistent.
-- **Leaderboard entries** are retained for the duration of the relevant board (daily, all-time) and may persist in aggregated form.
-- **Bottle messages** remain in the shared pool until removed.
+- **Reserved display names**, with the install ID that holds them, are retained until you reserve a different name or ask us to remove yours.
+- **All-time leaderboard entries** are retained indefinitely. The salted IP hash stored with an entry is erased once the entry is 30 days old.
+- **Daily Dive entries**, with their salted IP hash, are deleted after about 8 days.
+- **Rate-limit records** (salted IP hash and time) are removed once about 2 minutes old. **Run-start tokens** are removed after they expire at 4 hours.
+- **Bottle messages**, with the sender's install ID, remain in the shared pool until a player discards them, we remove them, or they fall outside the newest 2,000.
+- These removals run as a periodic cleanup, so a record can outlive its limit by a short time.
 - **Multiplayer match data** is transient and is discarded after the match ends.
 
 ---
@@ -86,7 +89,6 @@ Your display name, scores, and any bottle message you send are, by design, visib
 
 - **Local data** — To delete progress, settings, and profiles stored on your device, clear the app's local storage or uninstall the Game.
 - **Server data** — To request deletion of your display name, leaderboard entries, or a bottle message you submitted, contact us at the email below. We will respond within 30 days.
-- **Notifications** — You can disable daily-reminder notifications in the Game's settings or in your device settings at any time.
 
 Depending on your jurisdiction (e.g. GDPR, CCPA), you may have rights to access, correct, delete, or export your data. We do not sell personal information. Contact us to exercise any applicable right.
 
@@ -100,7 +102,7 @@ We protect data in transit with HTTPS encryption and apply access controls on ou
 
 ## 8. User-Generated Content
 
-Display names and bottle messages are user-generated content visible to other players. We apply an automatic profanity filter, and we reserve the right to remove or reset names and messages that are offensive, misleading, or impersonate others. To report content, contact us at the email below.
+Display names and bottle messages are user-generated content visible to other players. Our server applies an automatic profanity filter to both. The filter is automatic and will miss things. We reserve the right to remove or reset names and messages that are offensive, misleading, or impersonate others. To report content, contact us at the email below.
 
 ---
 
