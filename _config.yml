@@ -4,4 +4,9 @@ theme: minima
 url: "https://krool.github.io"
 baseurl: "/krool-world-legal"
 
-header_pages: []
+# An empty list makes minima fall back to every titled page, which put the 404 page in the menu.
+header_pages:
+  - privacy-policy.md
+  - terms-of-service.md
+  - divedude2-privacy.md
+  - divedude2-terms.md
