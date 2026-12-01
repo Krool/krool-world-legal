@@ -6,7 +6,7 @@ title: Privacy Policy - Combo Ace
 # Privacy Policy
 
 **Krool World**
-*Last updated: November 10, 2026*
+*Last updated: November 30, 2026*
 
 This privacy policy describes how Krool World ("we", "us", "our") collects, uses, and shares information when you use our mobile game **Combo Ace** (the "Game") on iOS.
 
@@ -38,7 +38,9 @@ The first time the Game reaches our server it creates an anonymous player record
 ### 1.4 Usage and error events
 The Game sends gameplay events to our own server: session start, level start, level complete or fail, hand types resolved, specials created and used, boosters used, continue offers, and reshuffles. If the Game hits an error it sends the error message, source file and line, and a short stack trace.
 
-Each event carries a timestamp and the Game version, and is stored with your player ID. Events do not include your name, email, or contacts. There is no setting to turn this off. We use no third-party analytics or crash-reporting SDK.
+Each event carries a timestamp and the Game version, and is stored with your player ID. Events do not include your name, email, or contacts. There is no setting to turn this off. We use no third-party analytics SDK.
+
+When the Game hits an error, it also sends a crash and error report to Sentry (sentry.io), a third-party crash-reporting service. A report contains the error message and where in the code it happened, the device type and operating system version, and the Game version. It contains no name or account, no player ID, and your IP address is not stored.
 
 ### 1.5 IP address
 Our server sees your IP address when the Game connects, as any server does. It is used for rate limiting and kept for about a minute for that purpose. Our hosting provider may keep its own standard logs.
@@ -77,11 +79,12 @@ We do **not** sell your personal information.
 | Service | Purpose | Data involved |
 |---------|---------|---------------|
 | Cloudflare | Hosts our server and database | Player record, progress, scores, friends, usage and error events, IP address |
+| Sentry (sentry.io) | Crash and error reports | The error, device type and operating system version, and Game version; no name, account, player ID or stored IP address |
 | Apple | Processes in-app purchases | Handled by Apple under its own privacy policy |
 
 Other players see the leaderboard and friend details listed in section 1.3.
 
-We do not share data with data brokers or advertising platforms. We may disclose information if required by law, subpoena, or court order.
+Sentry's privacy policy: <https://sentry.io/privacy/>. We do not share data with data brokers or advertising platforms. We may disclose information if required by law, subpoena, or court order.
 
 ---
 
