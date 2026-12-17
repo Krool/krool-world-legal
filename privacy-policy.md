@@ -6,7 +6,7 @@ title: Privacy Policy - Combo Ace
 # Privacy Policy
 
 **Krool World**
-*Last updated: November 30, 2026*
+*Last updated: December 17, 2026*
 
 This privacy policy describes how Krool World ("we", "us", "our") collects, uses, and shares information when you use our mobile game **Combo Ace** (the "Game") on iOS.
 
@@ -57,6 +57,9 @@ If you allow notifications, the Game schedules reminders on your device (lives r
 - No advertising SDKs and no third-party ads. No advertising identifier (IDFA) is collected.
 - The Game is not directed at children under 13 and we do not knowingly collect personal information from children.
 
+### 1.9 Feedback (web version only)
+The web version of the Game has a "Send feedback" box in Settings; the iOS app does not. If you use it, we receive what you type, an optional 1 to 5 rating, the Game version, the site it was sent from, and the time. It does not ask for your name or email, so please leave personal details out. Your IP address is held only in our server's memory for a few minutes, to limit how many messages one sender can send, and is not stored. Only the developer reads the messages.
+
 ---
 
 ## 2. How We Use Information
@@ -78,7 +81,7 @@ We do **not** sell your personal information.
 
 | Service | Purpose | Data involved |
 |---------|---------|---------------|
-| Cloudflare | Hosts our server and database | Player record, progress, scores, friends, usage and error events, IP address |
+| Cloudflare | Hosts our server and database | Player record, progress, scores, friends, usage and error events, IP address; feedback messages (web version) |
 | Sentry (sentry.io) | Crash and error reports | The error, device type and operating system version, and Game version; no name, account, player ID or stored IP address |
 | Apple | Processes in-app purchases | Handled by Apple under its own privacy policy |
 
@@ -93,6 +96,7 @@ Sentry's privacy policy: <https://sentry.io/privacy/>. We do not share data with
 - **Player record, progress, scores, and friends** are kept until you ask us to delete them. Removing a friend deletes the connection on both sides.
 - **Leaderboards** are rebuilt from stored scores every 15 minutes.
 - **Usage and error events** are kept by our hosting provider for up to three months.
+- **Feedback messages** (web version) are deleted after six months.
 - **Session tokens** expire after 30 days.
 - **Data on your device** is removed when you uninstall the Game.
 
