@@ -6,7 +6,7 @@ title: Privacy Policy — Dive Dude 2
 # Privacy Policy
 
 **Krool World**
-*Last updated: November 30, 2026*
+*Last updated: December 20, 2026*
 
 This privacy policy describes how Krool World ("we", "us", "our") collects, uses, and shares information when you use our game **Dive Dude 2** (the "Game") on iOS or the web.
 
@@ -25,6 +25,7 @@ The Game has **no login or account system**. You do not create an account, and w
 ### 2.1 Information you provide
 - **Display name** — You may choose a name for your diver. Your chosen name is stored on your device and registered with our online name service so it can appear on leaderboards and in multiplayer. Our server runs an automatic profanity filter on names: a filtered name is refused by the name registry and the leaderboards and replaced with a placeholder in multiplayer lobbies. A custom name you type is reserved for your install (see Install ID below) until you reserve a different one or ask us to remove it. Auto-generated names are not registered.
 - **Bottle messages** — The Game includes an optional "message in a bottle" feature. If you choose to write and send a short message, it is stored in a shared global pool and may be shown at random to other players. It is signed with your display name, avatar, and level as they were when you sent it. A message the profanity filter flags is discarded. The pool keeps the newest 2,000 messages, and a player who draws a message can discard it for everyone. Do not include personal information in a bottle message; treat anything you submit as public.
+- **Feedback** — Settings has a FEEDBACK button, on the web and in the iOS app. If you use it, we receive what you type, an optional 1 to 5 rating, the Game's version and platform (web or iOS), the site or app it was sent from, and the time. It does not ask for your name or email, so please leave personal details out. Your IP address is held only in our server's memory, for up to 15 minutes, to limit how many messages one sender can send, and is not stored. Only the developer reads the messages.
 
 ### 2.2 Information collected automatically
 - **Scores and run statistics** — When you post a score, your run result and associated statistics are sent to our leaderboard service and stored with your display name, selected diver, avatar, run duration, and cause of death. This includes Daily Dive results, which are ranked on a shared daily board. To deter cheating, our server records when a run starts and validates the elapsed time when you submit; no other personal data is used for this.
@@ -56,6 +57,7 @@ We use collected information to:
 - Keep display names consistent and unique across players
 - Operate the optional message-in-a-bottle feature
 - Host real-time multiplayer matches
+- Read the feedback you send, to fix and improve the Game
 - Route requests, apply rate limits, and protect our services from abuse
 
 We do **not** sell your personal information, and we do not use it for advertising.
@@ -68,7 +70,7 @@ We share information only with the following service providers, and only as nece
 
 | Service | Purpose | Data shared |
 |---------|---------|-------------|
-| Cloudflare (Workers, D1, Durable Objects) | Host the leaderboard, name registry, bottle-message pool, and multiplayer lobbies | Display name, scores and run stats, bottle messages, install ID, salted IP hash, transient match data, connection data |
+| Cloudflare (Workers, D1, Durable Objects) | Host the leaderboard, name registry, bottle-message pool, multiplayer lobbies, and feedback | Display name, scores and run stats, bottle messages, feedback messages, install ID, salted IP hash, transient match data, connection data |
 | Sentry (sentry.io) | Crash and error reports | The error, device or browser type, and Game version; no name, account or stored IP address |
 | Google Analytics (web only, with your consent) | Usage measurement | Anonymous gameplay events and standard session data |
 
@@ -86,6 +88,7 @@ Your display name, scores, and any bottle message you send are, by design, visib
 - **Bottle messages**, with the sender's install ID, remain in the shared pool until a player discards them, we remove them, or they fall outside the newest 2,000.
 - These removals run as a periodic cleanup, so a record can outlive its limit by a short time.
 - **Multiplayer match data** is transient and is discarded after the match ends.
+- **Feedback messages** are deleted after six months.
 
 ---
 
